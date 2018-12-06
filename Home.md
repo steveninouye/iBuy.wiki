@@ -4,8 +4,8 @@ Welcome to the iBuy wiki!
 
 [Bluebird Live]()
 
-+ [MVP list](mvp-list)
-+ [Schema](Database-Schema)
-+ [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes)
-+ [Backend routes](backend-routes)
++ [MVP List](MVP-List)
++ [Database Schema](Database-Schema)
++ [Redux State](Redux-State)
++ [Frontend Routes & Components](Frontend-Routes)
++ [Backend routes](Backend-Routes)
