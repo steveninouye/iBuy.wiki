@@ -3,20 +3,20 @@
 ## Public Routes
 | Path                      | Details                                       |
 |---------------------------|-----------------------------------------------|
-| `/`                       | Homepage with random products                 |
-| `/search?searchTerm=____` | Search Page listing results from search query |
-| `/:category`              | List products in `category`                   |
+| `/`                       | homepage with random products                 |
+| `/search?searchTerm=____` | search page listing results from search query |
+| `/:category`              | list products in `category`                   |
 
 ## Authorize Routes
 | Path            | Details                     |
 |-----------------|-----------------------------|
-| `/login`        | Log In Page                 |
-| `/signup`       | Sign Up Page                |
+| `/login`        | log in page                 |
+| `/signup`       | sign up page                |
 
 ## Protected Routes
 | Path               | Details                          |
 |--------------------|----------------------------------|
-| `/user/profile`    | Shows Logged In User information |
-| `/items/following` | Lists items bid on and watching  |
-| `/items/purchases` | Lists purchased items            |
-| `/items/selling`   | Lists items user has for sale    |
+| `/user/profile`    | shows logged in user information |
+| `/items/following` | lists items bid on and watching  |
+| `/items/purchases` | lists purchased items            |
+| `/items/selling`   | lists items user has for sale    |
