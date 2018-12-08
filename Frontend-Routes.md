@@ -8,12 +8,14 @@
 | `/:category`              | list products in `category`                   |
 
 ## Authorize Routes
+_not accessible if logged in_
 | Path            | Details                     |
 |-----------------|-----------------------------|
 | `/login`        | log in page                 |
 | `/signup`       | sign up page                |
 
 ## Protected Routes
+_accessible only if logged in_
 | Path               | Details                          |
 |--------------------|----------------------------------|
 | `/user/profile`    | shows logged in user information |
