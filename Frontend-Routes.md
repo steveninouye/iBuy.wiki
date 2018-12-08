@@ -9,6 +9,7 @@
 
 ## Authorize Routes
 _not accessible if logged in_
+
 | Path            | Details                     |
 |-----------------|-----------------------------|
 | `/login`        | log in page                 |
@@ -16,6 +17,7 @@ _not accessible if logged in_
 
 ## Protected Routes
 _accessible only if logged in_
+
 | Path               | Details                          |
 |--------------------|----------------------------------|
 | `/user/profile`    | shows logged in user information |
