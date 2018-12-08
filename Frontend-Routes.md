@@ -1,15 +1,22 @@
 # Frontend Routes
 
 ## Public Routes
-- `/` - Homepage
-- `/search?searchTerm=________` - Search Page (reveals the relevant results of their search query)
+| Path                      | Details                                       |
+|---------------------------|-----------------------------------------------|
+| `/`                       | Homepage with random products                 |
+| `/search?searchTerm=____` | Search Page listing results from search query |
+| `/:category`              | List products in `category`                   |
 
 ## Authorize Routes
-- `/login` - Login Page
-- `/signup` - Sign Up Page
+| Path            | Details                     |
+|-----------------|-----------------------------|
+| `/login`        | Log In Page                 |
+| `/signup`       | Sign Up Page                |
 
 ## Protected Routes
-- `/user/profile` - Allows user to modify their profile information
-- `/items/following` - Allows user to view items they bid on and are watching
-- `/items/purchases` - Allows user to view their purchased items
-- `/items/selling` - Allows user to view their items for sale
+| Path               | Details                          |
+|--------------------|----------------------------------|
+| `/user/profile`    | Shows Logged In User information |
+| `/items/following` | Lists items bid on and watching  |
+| `/items/purchases` | Lists purchased items            |
+| `/items/selling`   | Lists items user has for sale    |
