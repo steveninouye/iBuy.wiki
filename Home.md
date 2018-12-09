@@ -7,5 +7,5 @@ Welcome to the iBuy wiki!
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
 + [Redux State](Redux-State)
-+ [Frontend Routes & Components](Frontend-Routes)
++ [Frontend Routes](Frontend-Routes)
 + [Backend routes](Backend-Routes)
