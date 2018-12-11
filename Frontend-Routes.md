@@ -4,8 +4,8 @@
 | Path                      | Details                                       |
 |---------------------------|-----------------------------------------------|
 | `/`                       | homepage with random products                 |
-| `/search?searchTerm=____` | search page listing results from search query |
-| `/:category`              | list products in `category`                   |
+| `/search?query=____`      | search page listing results from search query |
+| `/:category`              | list products in `category` *bonus*           |
 
 ## Authorize Routes
 _not accessible if logged in_
@@ -18,9 +18,11 @@ _not accessible if logged in_
 ## Protected Routes
 _accessible only if logged in_
 
-| Path               | Details                          |
-|--------------------|----------------------------------|
-| `/user/profile`    | shows logged in user information |
-| `/items/following` | lists items bid on and watching  |
-| `/items/purchases` | lists purchased items            |
-| `/items/selling`   | lists items user has for sale    |
+| Path               | Details                                 |
+|--------------------|-----------------------------------------|
+| `/items/sell`      | displays form to sell an item           |
+| `/items/bid`       | displays form verifying user's bid      |
+| `/user/profile`    | shows logged in user information *bonus*|
+| `/items/following` | lists items bid on and watching *bonus* |
+| `/items/purchases` | lists purchased items *bonus*           |
+| `/items/selling`   | lists items user has for sale *bonus*   |
