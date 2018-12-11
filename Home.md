@@ -2,7 +2,7 @@
 
 Welcome to the iBuy wiki!
 
-[Bluebird Live]()
+[iBuy Live]()
 
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
