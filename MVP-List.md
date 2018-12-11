@@ -4,52 +4,64 @@ iBuy, is an online e-commerce platform which any user can post goods for sale an
 
 1. Authentication (2 days)
    - Users can Sign Up
-      - Rails validates password length
-      - Rails validates password confirmation matches (user will need to enter 2 identical passwords)
-      - Rails validates uniqueness of username
-      - Rails ensures that session_token is unique
-      - Logs user in upon sign up
+      - User is required to have a password longer than 6 characters
+      - User is required to retype their password for verification
+      - User is logged in upon sign up
+      - Application ensures session_token is unique
    - Users can Log In
       - User can refresh the page and stay logged in
-      - Displays Log out option to user
-      - Does not allow user to navigate to Log In Route
+      - User has the option to log out
+      - User is unable to visit the log in page
    - Users can Log Out
-      - Displays Log In and Sign Up Option to user
+      - User has the option to log in and sign up
       - Does not allow user to navigate to protected routes
-   - App has a demo Log In
+   - Visitors have the option to use a demo log in
 
-2. Deployment
-   - App is deployed on Heroku
+2. Homepage (1 day)
+   - Homepage is styled with links to sign up, log in, and log out
 
-3. GitHub Repository README
-   - App's GitHub repository has a presentable README describing the App and giving any instructions needed
+3. Deployment (2 hours)
+   - Application is deployed on Heroku
 
-4. Product Search
-   - App allows user to search for items and displays relevant results
-      - Displays title
-      - Displays picture
-      - Displays current price
-      - Displays time left
+4. GitHub Repository README (4 hours)
+   - Application's GitHub repository has a presentable README describing the App and giving any instructions needed
 
-5. Product Details
-   - App allows user to view details of items they click on
-      - Displays all Product details (title, description, current bid, number of bids, shipping, owner username)
-      - Allows user to watch items
+5. Selling Items (2 days)
+   - User is able to post items for sale including:
+      - photos
+      - title
+      - description
 
-6. Bid
-   - App allows user to place bid and see time remaining in current time
+6. Product Search (2 days)
+   - User is able to search for items and view relevant results based on title
+   - Search results are displayed with:
+      - title
+      - picture
+      - current price
+      - time left
 
-7. User Profile
-   - App allows to user to see lists of
+7. Product Details (1 day)
+   - User is able to view details of items they select
+   - Page displays:
+      - title
+      - description
+      - current bid
+      - number of bids
+      - shipping cost
+      - owner username
+   - User is able to watch items *bonus
+
+8. Bidding (2 days)
+   - User is required to log in before submitting a valid bid
+   - User is able to place a maximum bid
+   - User is able to see the time remaining while on the bid form
+
+9. User Profile (2 days) bonus
+   - User is able to see items they are in relation with when they are logged in
+   - User is able to view:
       - items they are watching
       - items they bid on
       - items they purchased
 
-9. User Settings
-   - App allows user to change their password and location (address)
-
-10. Selling Items
-   - App allows user to post items for sale with
-      - photos
-      - title
-      - description
+10. User Settings (1 day) bonus
+   - User is able to change their password and location (address)
