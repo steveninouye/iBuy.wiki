@@ -10,7 +10,7 @@
 | `username`        | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `location`        | string    |                           |
+| `location`        | string    | *bonus                    |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -22,9 +22,9 @@
 | `user_id`     | integer   | not null              |
 | `sell_by`     | datetime  | not null              |
 | `title`       | string    | not null              |
-| `location`    | string    | not null
+| `location`    | string    | not null, *bonus      |  
 | `description` | text      |                       |
-| `buy_it_now`  | integer   |                       |
+| `buy_it_now`  | integer   | *bonus                |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
@@ -76,15 +76,3 @@ _joins table for many to many relationship between categories and products_
 | `name`       | string    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
-
-## `photos` (to use as placeholder until AWS lesson)
-
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `product_id` | integer   | indexed               |
-| `url`        | string    | not null              |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
-
-_product can have many photos_
