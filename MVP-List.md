@@ -64,4 +64,6 @@ iBuy, is an online e-commerce platform which any user can post goods for sale an
       - items they purchased
 
 10. User Settings (1 day) bonus
-   - User is able to change their password and location (address)
+   - User is able to change their information:
+      - password
+      - location (address)
