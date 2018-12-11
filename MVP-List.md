@@ -63,6 +63,7 @@ iBuy, is an online e-commerce platform which any user can post goods for sale an
    - User is able to place a maximum bid
    - User is able to see the time remaining while on the bid form
    - Application gives the user feedback on if their bid is winning
+   - Application requires bid to be higher than the current price
 
 9. User Profile (2 days) bonus
    - User is able to see items they are in relation with when they are logged in
