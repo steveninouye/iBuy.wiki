@@ -40,6 +40,7 @@ iBuy, is an online e-commerce platform which any user can post goods for sale an
 
 6. Product Search (2 days)
    - User is able to search for items and view relevant results based on title
+   - Only items that are currently for sale are listed
    - Search results are displayed with:
       - title
       - picture
