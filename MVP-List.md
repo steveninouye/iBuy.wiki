@@ -8,10 +8,16 @@ iBuy, is an online e-commerce platform which any user can post goods for sale an
       - User is required to retype their password for verification
       - User is logged in upon sign up
       - Application ensures session_token is unique
+      - Application gives feedback to user upon log in submission
+         - sign up errors
+         - sign up confirmation
    - Users can Log In
       - User can refresh the page and stay logged in
       - User has the option to log out
       - User is unable to visit the log in page
+      - Application gives feedback to user upon log in submission
+         - log in errors
+         - log in confirmation
    - Users can Log Out
       - User has the option to log in and sign up
       - Does not allow user to navigate to protected routes
@@ -55,6 +61,7 @@ iBuy, is an online e-commerce platform which any user can post goods for sale an
    - User is required to log in before submitting a valid bid
    - User is able to place a maximum bid
    - User is able to see the time remaining while on the bid form
+   - Application gives the user feedback on if their bid is winning
 
 9. User Profile (2 days) bonus
    - User is able to see items they are in relation with when they are logged in
