@@ -2,7 +2,7 @@
 
 Welcome to the iBuy wiki!
 
-[iBuy Live](https://ibuy-aa.herokuapp.com)
+[iBuy Live](https://ibuyapp.herokuapp.com)
 
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
